@@ -1,0 +1,275 @@
+{
+  "model": "rules",
+  "cases": 24,
+  "fully_correct": 13,
+  "part_precision": 0.912,
+  "part_recall": 0.969,
+  "ltb_correct": 21,
+  "sent_to_review": 7,
+  "wrong_and_unflagged": 7,
+  "wrong_and_unflagged_ids": [
+    "eol-iso-dates",
+    "eol-us-dates",
+    "eol-with-replacement",
+    "eol-partial-family",
+    "pdn-with-dates-swapped",
+    "pcn-two-sections",
+    "eol-table"
+  ],
+  "errors": 0,
+  "p50_ms": 0,
+  "rows": [
+    {
+      "id": "eol-iso-dates",
+      "ms": 4,
+      "wrong_fields": [
+        "type"
+      ],
+      "wrong": true,
+      "review": false,
+      "reasons": [],
+      "expected_review": false
+    },
+    {
+      "id": "eol-written-dates",
+      "ms": 1,
+      "wrong_fields": [],
+      "wrong": false,
+      "review": false,
+      "reasons": [],
+      "expected_review": false
+    },
+    {
+      "id": "eol-us-dates",
+      "ms": 0,
+      "wrong_fields": [
+        "lts"
+      ],
+      "wrong": true,
+      "review": false,
+      "reasons": [],
+      "expected_review": false
+    },
+    {
+      "id": "eol-with-replacement",
+      "ms": 0,
+      "wrong_fields": [
+        "parts"
+      ],
+      "wrong": true,
+      "review": false,
+      "reasons": [],
+      "expected_review": false
+    },
+    {
+      "id": "eol-no-ltb",
+      "ms": 0,
+      "wrong_fields": [],
+      "wrong": false,
+      "review": true,
+      "reasons": [
+        "end of life without a last time buy date"
+      ],
+      "expected_review": true
+    },
+    {
+      "id": "pcn-site-transfer",
+      "ms": 0,
+      "wrong_fields": [],
+      "wrong": false,
+      "review": false,
+      "reasons": [],
+      "expected_review": false
+    },
+    {
+      "id": "pcn-datasheet",
+      "ms": 0,
+      "wrong_fields": [],
+      "wrong": false,
+      "review": false,
+      "reasons": [],
+      "expected_review": false
+    },
+    {
+      "id": "pcn-material",
+      "ms": 0,
+      "wrong_fields": [],
+      "wrong": false,
+      "review": false,
+      "reasons": [],
+      "expected_review": false
+    },
+    {
+      "id": "eol-many-parts",
+      "ms": 0,
+      "wrong_fields": [],
+      "wrong": false,
+      "review": false,
+      "reasons": [],
+      "expected_review": false
+    },
+    {
+      "id": "eol-dotted-date",
+      "ms": 0,
+      "wrong_fields": [
+        "ltb"
+      ],
+      "wrong": true,
+      "review": true,
+      "reasons": [
+        "end of life without a last time buy date"
+      ],
+      "expected_review": false
+    },
+    {
+      "id": "other-newsletter",
+      "ms": 0,
+      "wrong_fields": [],
+      "wrong": false,
+      "review": true,
+      "reasons": [
+        "no part numbers found"
+      ],
+      "expected_review": true
+    },
+    {
+      "id": "pcn-aecq",
+      "ms": 0,
+      "wrong_fields": [],
+      "wrong": false,
+      "review": false,
+      "reasons": [],
+      "expected_review": false
+    },
+    {
+      "id": "eol-partial-family",
+      "ms": 0,
+      "wrong_fields": [
+        "parts"
+      ],
+      "wrong": true,
+      "review": false,
+      "reasons": [],
+      "expected_review": false
+    },
+    {
+      "id": "pcn-wafer",
+      "ms": 0,
+      "wrong_fields": [],
+      "wrong": false,
+      "review": false,
+      "reasons": [],
+      "expected_review": false
+    },
+    {
+      "id": "eol-written-short",
+      "ms": 0,
+      "wrong_fields": [
+        "ltb"
+      ],
+      "wrong": true,
+      "review": true,
+      "reasons": [
+        "end of life without a last time buy date"
+      ],
+      "expected_review": false
+    },
+    {
+      "id": "pdn-with-dates-swapped",
+      "ms": 0,
+      "wrong_fields": [
+        "type"
+      ],
+      "wrong": true,
+      "review": false,
+      "reasons": [],
+      "expected_review": false
+    },
+    {
+      "id": "pcn-label",
+      "ms": 0,
+      "wrong_fields": [],
+      "wrong": false,
+      "review": true,
+      "reasons": [
+        "no part numbers found"
+      ],
+      "expected_review": true
+    },
+    {
+      "id": "eol-lowercase",
+      "ms": 0,
+      "wrong_fields": [
+        "parts"
+      ],
+      "wrong": true,
+      "review": true,
+      "reasons": [
+        "no part numbers found"
+      ],
+      "expected_review": false
+    },
+    {
+      "id": "pcn-two-sections",
+      "ms": 0,
+      "wrong_fields": [
+        "parts"
+      ],
+      "wrong": true,
+      "review": false,
+      "reasons": [],
+      "expected_review": false
+    },
+    {
+      "id": "eol-ltb-passed",
+      "ms": 0,
+      "wrong_fields": [],
+      "wrong": false,
+      "review": false,
+      "reasons": [],
+      "expected_review": false
+    },
+    {
+      "id": "pcn-firmware",
+      "ms": 0,
+      "wrong_fields": [],
+      "wrong": false,
+      "review": false,
+      "reasons": [],
+      "expected_review": false
+    },
+    {
+      "id": "eol-table",
+      "ms": 0,
+      "wrong_fields": [
+        "lts"
+      ],
+      "wrong": true,
+      "review": false,
+      "reasons": [],
+      "expected_review": false
+    },
+    {
+      "id": "other-price",
+      "ms": 0,
+      "wrong_fields": [],
+      "wrong": false,
+      "review": false,
+      "reasons": [],
+      "expected_review": false
+    },
+    {
+      "id": "eol-ltb-phrase",
+      "ms": 0,
+      "wrong_fields": [
+        "ltb"
+      ],
+      "wrong": true,
+      "review": true,
+      "reasons": [
+        "end of life without a last time buy date"
+      ],
+      "expected_review": false
+    }
+  ]
+}
